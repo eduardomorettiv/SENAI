@@ -96,5 +96,6 @@ delimiter ;
 
 -- Chamar o procedimento armazenado
 call insere_dados();
+
 -- Verificar se houve altarações;
 select * from dados_clientes;
