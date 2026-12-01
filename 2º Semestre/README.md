@@ -1,4 +1,4 @@
-# 2º Semestre o Senai
+# 2º Semestre do Senai
 
 ## Matérias
 - Banco de Dados
